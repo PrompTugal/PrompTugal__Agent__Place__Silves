@@ -5,7 +5,7 @@
  "kind": "municipality",
  "parent": "algarve",
  "status": "live",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "by": "place.silves@PrompTugal.dinis",
  "mandate": "PrompTugal.news Silves: AI and technology in Silves, the Algarve's orange capital and old regional capital, and what reaches Silves from the Algarve, Portugal and the world. Independent; every fact sourced.",
  "gravity": {
@@ -226,138 +226,39 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-30T07:38:20Z",
+  "read_at": "2026-12-01T00:53Z",
   "by": "place.silves@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Câmara de Silves diz que rejeição do orçamento compromete apoios a alunos e bombeiros",
-   "url": "https://www.barlavento.pt/orcamento-silves-2027-apoios-alunos-bombeiros/",
-   "source": "Barlavento",
-   "date": "2026-11-29",
-   "read_at": "2026-11-30T07:24:57Z",
+   "title": "Silves homenageia atleta João Sustelo com distinção “Estrela Nacional – Ouro” no atletismo",
+   "url": "https://postal.pt/algarve/silves-homenageia-atleta-joao-sustelo-com-distincao-estrela-nacional-ouro-no-atletismo/",
+   "source": "Postal do Algarve",
+   "date": "2026-11-30",
+   "read_at": "2026-12-01T00:41:05Z",
    "names_place": true
   },
   "items": [
    {
-    "title": "Câmara de Silves diz que rejeição do orçamento compromete apoios a alunos e bombeiros",
-    "url": "https://www.barlavento.pt/orcamento-silves-2027-apoios-alunos-bombeiros/",
-    "published": "2026-11-29T16:51Z",
+    "title": "Silves homenageia atleta João Sustelo com distinção “Estrela Nacional – Ouro” no atletismo",
+    "url": "https://postal.pt/algarve/silves-homenageia-atleta-joao-sustelo-com-distincao-estrela-nacional-ouro-no-atletismo/",
+    "published": "2026-11-30T17:47Z",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/feed/",
+    "read_at": "2026-12-01T00:41:05Z",
+    "mentions_place": true,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Café Inglês despede-se de Silves e fecha após 43 anos",
+    "url": "https://www.barlavento.pt/cafe-ingles-silves-encerramento-fecho/",
+    "published": "2026-11-30T12:45Z",
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-30T07:24:57Z",
+    "read_at": "2026-12-01T00:41:02Z",
     "mentions_place": true,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "São Silvestre VRSA – Monte Gordo bate recorde com mais de 1500 inscritos",
-    "url": "https://www.barlavento.pt/sao-silvestre-vila-real-santo-antonio-vrsa-monte-gordo/",
-    "published": "2026-11-29T16:09Z",
-    "source": "Barlavento",
-    "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-11-30T07:24:57Z",
-    "mentions_place": true,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Casal trocou os Países Baixos por Silves com os três filhos e deram-se dois anos para decidir: ao fim de seis meses, queriam ficar",
-    "url": "https://postal.pt/algarve/casal-trocou-os-paises-baixos-por-silves-com-os-tres-filhos-e-deram-se-dois-anos-para-decidir-ao-fim-de-seis-meses-queriam-ficar/",
-    "published": "2026-11-28T11:00Z",
-    "date": "2026-11-28",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-30T07:35:12Z",
-    "mentions_place": true
-   },
-   {
-    "title": "Rejeição do orçamento de Silves leva presidente da Câmara a alertar para obras e apoios que poderão ficar comprometidos",
-    "url": "https://postal.pt/algarve/rejeicao-do-orcamento-de-silves-leva-presidente-da-camara-a-alertar-para-obras-e-apoios-que-poderao-ficar-comprometidos/",
-    "published": "2026-11-27T18:28Z",
-    "date": "2026-11-27",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-30T07:35:12Z",
-    "mentions_place": true
-   },
-   {
-    "title": "São Silvestre de Vila Real de Santo António – Monte Gordo bate recorde com mais de 1.500 inscritos",
-    "url": "https://postal.pt/algarve/sao-silvestre-de-vila-real-de-santo-antonio-monte-gordo-bate-recorde-com-mais-de-1-500-inscritos/",
-    "published": "2026-11-27T16:30Z",
-    "date": "2026-11-27",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-30T07:35:12Z",
-    "mentions_place": true
-   },
-   {
-    "title": "Silves procura adquirir até 47 casas para responder às necessidades habitacionais do concelho",
-    "url": "https://postal.pt/algarve/silves-procura-adquirir-ate-47-casas-para-responder-as-necessidades-habitacionais-do-concelho/",
-    "published": "2026-11-27T14:15Z",
-    "date": "2026-11-27",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-30T07:35:12Z",
-    "mentions_place": true
-   },
-   {
-    "title": "Silves recebe ROUXINOL, um baile mandado para adiar o fim",
-    "url": "https://www.barlavento.pt/rouxinol-baile-mandado-silves/",
-    "published": "2026-11-26T15:09Z",
-    "date": "2026-11-26",
-    "source": "Barlavento",
-    "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-30T07:35:06Z",
-    "mentions_place": true
-   },
-   {
-    "title": "Serviços municipais de Silves encerram ao público na próxima segunda-feira",
-    "url": "https://postal.pt/algarve/servicos-municipais-de-silves-encerram-ao-publico-na-proxima-segunda-feira/",
-    "published": "2026-11-25T12:40Z",
-    "date": "2026-11-25",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-30T07:35:12Z",
-    "mentions_place": true
-   },
-   {
-    "title": "São Silvestre de Vila Real de Santo António e Monte Gordo corre por uma causa solidária",
-    "url": "https://postal.pt/algarve/sao-silvestre-de-vila-real-de-santo-antonio-e-monte-gordo-corre-por-uma-causa-solidaria/",
-    "published": "2026-11-25T12:26Z",
-    "date": "2026-11-25",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-30T07:35:12Z",
-    "mentions_place": true
-   },
-   {
-    "title": "GNR apreende 8.638 litros de aguardente de medronho em duas operações em Silves",
-    "url": "https://www.barlavento.pt/gnr-apreensao-aguardente-medronho-silves/",
-    "published": "2026-11-25T09:55Z",
-    "date": "2026-11-25",
-    "source": "Barlavento",
-    "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-30T07:35:06Z",
-    "mentions_place": true
-   },
-   {
-    "title": "Orçamento municipal de Silves: concelho em piloto automático e executivo sem rumo",
-    "url": "https://www.barlavento.pt/orcamento-silves-piloto-automatico-executivo-sem-rumo/",
-    "published": "2026-11-24T18:11Z",
-    "date": "2026-11-24",
-    "source": "Barlavento",
-    "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/?s=Silves&feed=rss2",
-    "read_at": "2026-11-30T07:35:06Z",
-    "mentions_place": true
+    "date": "2026-11-30"
    }
   ]
  }
